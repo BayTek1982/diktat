@@ -4,6 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bayazit Diktiergerät</title>
+<meta name="description" content="Diktieren, Handschrift scannen, Notizen und Aufgaben.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Bayazit Diktiergerät">
+<meta property="og:description" content="Diktieren, Handschrift scannen, Notizen und Aufgaben.">
+<meta property="og:url" content="https://diktat.kompassapps.de/">
+<meta property="og:image" content="https://diktat.kompassapps.de/vorschau.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b0f14">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Diktat">
@@ -854,5 +864,7 @@ $('bkIn').onchange=async e=>{
 
 if("serviceWorker" in navigator&&location.protocol==="https:"){navigator.serviceWorker.register("sw.js").catch(()=>{})}
 </script>
+<script src="kompass-start.js"></script>
+<script src="kompass-farben.js"></script>
 </body>
 </html>
